@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join SparkMeet (18+)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="auth-body">
+  <main class="auth-layout">
+    <section class="auth-media auth-media-register" aria-label="Brand visual panel">
+      <div class="auth-media-overlay"></div>
+      <div class="auth-media-content">
+        <a href="index.html" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </span>
+          <span>SparkMeet</span>
+          <span class="age-pill age-pill-light">18+</span>
+        </a>
+
+        <div class="media-card">
+          <span class="media-badge">Friends First · Casual Dating</span>
+          <h2>Create your profile and meet people on your terms.</h2>
+          <p>
+            Join local hangout groups, post your member card with a direct WhatsApp link, and connect respectfully with consenting adults.
+          </p>
+          <ul class="media-checklist">
+            <li>Strictly 18+ consenting adults</li>
+            <li>Optional WhatsApp OTP badge</li>
+            <li>Public-place safety reminders</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+        <a href="index.html" class="back-link">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12" />
+            <polyline points="12 19 5 12 12 5" />
+          </svg>
+          Back to SparkMeet
+        </a>
+
+        <div class="auth-heading">
+          <h1>Create your account</h1>
+          <p>For consenting adults (18+) looking for casual dating and FWB hangouts.</p>
+        </div>
+
+        <div class="alert alert-info">
+          <strong>Demo mode:</strong> Accounts are saved locally in <code>localStorage</code>. Do not use a real password.
+        </div>
+
+        <div class="alert alert-error hidden" id="authError" role="alert"></div>
+
+        <form id="registerForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">Display name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Alex Morgan" autocomplete="name" required />
+            <span class="field-error" id="fullNameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="registerEmail">Email address</label>
+            <input type="email" id="registerEmail" name="email" placeholder="you@example.com" autocomplete="email" required />
+            <span class="field-error" id="registerEmailError"></span>
+          </div>
+
+          <div class="form-group">
+            <div class="label-row">
+              <label for="registerPassword">Password</label>
+              <button type="button" class="text-btn" id="togglePasswordBtn">Show</button>
+            </div>
+            <input type="password" id="registerPassword" name="password" placeholder="At least 6 characters" autocomplete="new-password" required />
+            <span class="field-error" id="registerPasswordError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Confirm password</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password" autocomplete="new-password" required />
+            <span class="field-error" id="confirmPasswordError"></span>
+          </div>
+
+          <div class="form-check-row">
+            <label class="checkbox-label">
+              <input type="checkbox" id="acceptTerms" required />
+              <span>I confirm I am 18+ and agree to respectful, consent-first community guidelines (local demo).</span>
+            </label>
+            <span class="field-error" id="acceptTermsError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Join SparkMeet</button>
+        </form>
+
+        <p class="auth-switch">
+          Already have an account? <a href="login.html">Log in</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script>
+    Auth.initRegisterPage();
+  </script>
+</body>
+</html>
